@@ -1,0 +1,64 @@
+[debug] [2025-09-11T09:33:33.257Z] ----------------------------------------------------------------------
+[debug] [2025-09-11T09:33:33.262Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\NITHISH\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init hosting
+[debug] [2025-09-11T09:33:33.263Z] CLI Version:   14.15.2
+[debug] [2025-09-11T09:33:33.264Z] Platform:      win32
+[debug] [2025-09-11T09:33:33.264Z] Node Version:  v22.14.0
+[debug] [2025-09-11T09:33:33.265Z] Time:          Thu Sep 11 2025 15:03:33 GMT+0530 (India Standard Time)
+[debug] [2025-09-11T09:33:33.265Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-11T09:33:33.503Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-11T09:33:33.504Z] > authorizing via signed-in user (acharnithish44@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\NITHISH\UserManagement-GCP\UserManagement
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-09-11T09:45:39.919Z] Using project from CLI flag: angular-localstorage-table
+[debug] [2025-09-11T09:45:39.924Z] Checked if tokens are valid: true, expires at: 1757586632374
+[debug] [2025-09-11T09:45:39.924Z] Checked if tokens are valid: true, expires at: 1757586632374
+[debug] [2025-09-11T09:45:39.928Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/angular-localstorage-table [none]
+[debug] [2025-09-11T09:45:42.375Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/angular-localstorage-table 200
+[debug] [2025-09-11T09:45:42.375Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/angular-localstorage-table {"projectId":"angular-localstorage-table","projectNumber":"613319343055","displayName":"angular-localstorage-table","name":"projects/angular-localstorage-table","resources":{"hostingSite":"angular-localstorage-table"},"state":"ACTIVE","etag":"1_91bf781a-22eb-42ec-abda-e214f4be7fab"}
+[info] i  Using project angular-localstorage-table (angular-localstorage-table) 
+[info] 
+=== Hosting Setup
+[debug] [2025-09-11T09:45:42.383Z] Checked if tokens are valid: true, expires at: 1757586632374
+[debug] [2025-09-11T09:45:42.384Z] Checked if tokens are valid: true, expires at: 1757586632374
+[debug] [2025-09-11T09:45:42.384Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/angular-localstorage-table [none]
+[debug] [2025-09-11T09:45:43.254Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/angular-localstorage-table 200
+[debug] [2025-09-11T09:45:43.255Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/angular-localstorage-table {"projectId":"angular-localstorage-table","projectNumber":"613319343055","displayName":"angular-localstorage-table","name":"projects/angular-localstorage-table","resources":{"hostingSite":"angular-localstorage-table"},"state":"ACTIVE","etag":"1_91bf781a-22eb-42ec-abda-e214f4be7fab"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[debug] [2025-09-11T09:46:22.722Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (C:\Users\NITHISH\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\@inquirer\core\dist\commonjs\lib\create-prompt.js:101:37)
+    at Interface.emit (node:events:518:28)
+    at Interface.emit (node:domain:489:12)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1124:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:263:20)
+    at ReadStream.emit (node:events:530:35)
+    at ReadStream.emit (node:domain:489:12)
+    at emitKeys (node:internal/readline/utils:370:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+[error] 
+[error] Error: An unexpected error has occurred.

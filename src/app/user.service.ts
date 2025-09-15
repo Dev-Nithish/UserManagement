@@ -1,8 +1,17 @@
 import { Injectable } from '@angular/core';
 import { Observable, from } from 'rxjs';
 import { map } from 'rxjs/operators';
-import { initializeApp } from 'firebase/app';
-import { getFirestore, collection, addDoc, doc, getDocs, updateDoc, deleteDoc, Timestamp } from 'firebase/firestore';
+import { initializeApp, getApps } from 'firebase/app';
+import {
+  getFirestore,
+  collection,
+  addDoc,
+  doc,
+  updateDoc,
+  deleteDoc,
+  Timestamp
+} from 'firebase/firestore';
+import { collectionData } from '@angular/fire/firestore';
 
 // Firebase config — replace with your project config
 const firebaseConfig = {
@@ -15,8 +24,8 @@ const firebaseConfig = {
   measurementId: 'G-9YMRVQ53PR'
 };
 
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
+// ✅ Prevent duplicate initialization
+const app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
 const db = getFirestore(app);
 
 export interface User {
@@ -35,16 +44,9 @@ export class UserService {
 
   constructor() {}
 
-  // 🔥 CRUD Operations using Firestore
+  // ✅ Real-time updates
   getUsers(): Observable<User[]> {
-    return from(getDocs(this.usersCollection)).pipe(
-      map(snapshot =>
-        snapshot.docs.map(docSnap => ({
-          id: docSnap.id,
-          ...docSnap.data()
-        } as User))
-      )
-    );
+    return collectionData(this.usersCollection, { idField: 'id' }) as Observable<User[]>;
   }
 
   addUser(user: User): Observable<User> {
@@ -66,4 +68,5 @@ export class UserService {
     const userDoc = doc(db, 'users', id);
     return from(deleteDoc(userDoc));
   }
+
 }
